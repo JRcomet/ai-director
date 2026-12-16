@@ -137,4 +137,4 @@ Sukhikh 等人引用的分法里，导演游戏被看作比角色游戏更不成
 - Wells, H. G. (1911). *Floor Games*. [古登堡计划全文](https://gutenberg.org/cache/epub/3690/pg3690-images.html)
 - 丰子恺 (1926).《给我的孩子们》. 引文转引自[十点读书 2022](https://m.163.com/dy/article/HIS3GREL05258K7A.html)
 - 香港教育局.「以遊戲為策略」課程設計：玩具. [PDF](https://www.edb.gov.hk/attachment/tc/curriculum-development/major-level-of-edu/preprimary/curriculum-resources/Play-based.toy.pdf)
-- 自己的材料：2026 年 12 月上旬扫的 11 个中文 AI 账号、607 条帖子；Codex 2026 年 9 月 15 日写的开发日志。
+- 自己的材料：2026 年 12 月上旬扫的 11 个中文 AI 账号、607 条帖子；Codex 2026 年 9 月 15 日写的[开发日志](资料/开发日志_2026-09-15.md)；《大唐乘风录》项目的[协作规则](资料/项目协作规则_AGENTS.md)；我的 [AI 协作军规 v4](资料/AI协作军规_v4.md)。
